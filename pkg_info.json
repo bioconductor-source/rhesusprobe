@@ -1,0 +1,8 @@
+{
+  "filename": "rhesusprobe_2.18.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "rhesusprobe",
+  "source_ver": "src/contrib/rhesusprobe_2.18.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/rhesusprobe_2.18.0.tar.gz",
+  "version": "2.18.0"
+}
